@@ -49,51 +49,51 @@ The global **Edge Computing & Edge Developer Platform** market is estimated at *
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending). Click any star badge to view its stargazers.
+Sorted by GitHub_Stars (descending). Click any Stars_Badge to view its stargazers.
 
-- **[Supabase (Self-Hosted Stack)](https://github.com/supabase/supabase)** [![GitHub stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
+- **[Supabase (Self-Hosted Stack)](https://github.com/supabase/supabase)** [![GitHub_Stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
   Complete open-source Backend-as-a-Service combining PostgreSQL, PostgREST, GoTrue auth, Realtime engine, Storage API, and Edge Runtime deployable via Docker or Kubernetes.
 
-- **[Deno (`denoland/deno`)](https://github.com/denoland/deno)** [![GitHub stars](https://img.shields.io/github/stars/denoland/deno?style=social&color=white)](https://github.com/denoland/deno/stargazers)  
+- **[Deno (`denoland/deno`)](https://github.com/denoland/deno)** [![GitHub_Stars](https://img.shields.io/github/stars/denoland/deno?style=social&color=white)](https://github.com/denoland/deno/stargazers)  
   Modern, secure open-source JavaScript and TypeScript runtime featuring built-in tooling, Web Standard APIs, sandboxing, and self-hostable edge serverless execution.
 
-- **[Coolify](https://github.com/coollabsio/coolify)** [![GitHub stars](https://img.shields.io/github/stars/coollabsio/coolify?style=social&color=white)](https://github.com/coollabsio/coolify/stargazers)  
+- **[Coolify](https://github.com/coollabsio/coolify)** [![GitHub_Stars](https://img.shields.io/github/stars/coollabsio/coolify?style=social&color=white)](https://github.com/coollabsio/coolify/stargazers)  
   Flagship open-source, self-hostable Heroku, Netlify, and Vercel alternative enabling automatic Git deployments, PR previews, SSL certificates, databases, and Docker services on any VPS.
 
-- **[PocketBase](https://github.com/pocketbase/pocketbase)** [![GitHub stars](https://img.shields.io/github/stars/pocketbase/pocketbase?style=social&color=white)](https://github.com/pocketbase/pocketbase/stargazers)  
+- **[PocketBase](https://github.com/pocketbase/pocketbase)** [![GitHub_Stars](https://img.shields.io/github/stars/pocketbase/pocketbase?style=social&color=white)](https://github.com/pocketbase/pocketbase/stargazers)  
   Ultra-lightweight, single-binary open-source backend written in Go bundling an embedded SQLite database, real-time subscriptions, user auth, file storage, and an admin UI.
 
-- **[Appwrite](https://github.com/appwrite/appwrite)** [![GitHub stars](https://img.shields.io/github/stars/appwrite/appwrite?style=social&color=white)](https://github.com/appwrite/appwrite/stargazers)  
+- **[Appwrite](https://github.com/appwrite/appwrite)** [![GitHub_Stars](https://img.shields.io/github/stars/appwrite/appwrite?style=social&color=white)](https://github.com/appwrite/appwrite/stargazers)  
   End-to-end open-source Backend-as-a-Service platform offering databases, OAuth/SSO authentication, file storage, serverless functions, and real-time events.
 
-- **[Dokploy](https://github.com/Dokploy/dokploy)** [![GitHub stars](https://img.shields.io/github/stars/Dokploy/dokploy?style=social&color=white)](https://github.com/Dokploy/dokploy/stargazers)  
+- **[Dokploy](https://github.com/Dokploy/dokploy)** [![GitHub_Stars](https://img.shields.io/github/stars/Dokploy/dokploy?style=social&color=white)](https://github.com/Dokploy/dokploy/stargazers)  
   Modern open-source Platform-as-a-Service (PaaS) built on Docker and Traefik offering one-click app templates, multi-server cluster scaling, database backups, and Git-push CI/CD.
 
-- **[Dokku](https://github.com/dokku/dokku)** [![GitHub stars](https://img.shields.io/github/stars/dokku/dokku?style=social&color=white)](https://github.com/dokku/dokku/stargazers)  
+- **[Dokku](https://github.com/dokku/dokku)** [![GitHub_Stars](https://img.shields.io/github/stars/dokku/dokku?style=social&color=white)](https://github.com/dokku/dokku/stargazers)  
   Lightweight, Docker-powered mini-Heroku PaaS supporting familiar `git push` workflows, Cloud Native Buildpacks, zero-downtime deploys, and official database/cache plugins.
 
-- **[SST (Serverless Stack)](https://github.com/sst/sst)** [![GitHub stars](https://img.shields.io/github/stars/sst/sst?style=social&color=white)](https://github.com/sst/sst/stargazers)  
+- **[SST (Serverless Stack)](https://github.com/sst/sst)** [![GitHub_Stars](https://img.shields.io/github/stars/sst/sst?style=social&color=white)](https://github.com/sst/sst/stargazers)  
   Open-source framework for building full-stack serverless and edge applications on AWS and Cloudflare with live local debugging and infrastructure-as-code in TypeScript.
 
-- **[OpenFaaS](https://github.com/openfaas/faas)** [![GitHub stars](https://img.shields.io/github/stars/openfaas/faas?style=social&color=white)](https://github.com/openfaas/faas/stargazers)  
+- **[OpenFaaS](https://github.com/openfaas/faas)** [![GitHub_Stars](https://img.shields.io/github/stars/openfaas/faas?style=social&color=white)](https://github.com/openfaas/faas/stargazers)  
   Open-source serverless functions platform making it simple to deploy event-driven functions and microservices onto Kubernetes and edge clusters with auto-scaling.
 
-- **[CapRover](https://github.com/caprover/caprover)** [![GitHub stars](https://img.shields.io/github/stars/caprover/caprover?style=social&color=white)](https://github.com/caprover/caprover/stargazers)  
+- **[CapRover](https://github.com/caprover/caprover)** [![GitHub_Stars](https://img.shields.io/github/stars/caprover/caprover?style=social&color=white)](https://github.com/caprover/caprover/stargazers)  
   Easy-to-use open-source PaaS and automated web server manager turning bare-metal or cloud VMs into a scalable Heroku-like deployment platform with Let's Encrypt SSL.
 
-- **[Kamal](https://github.com/basecamp/kamal)** [![GitHub stars](https://img.shields.io/github/stars/basecamp/kamal?style=social&color=white)](https://github.com/basecamp/kamal/stargazers)  
+- **[Kamal](https://github.com/basecamp/kamal)** [![GitHub_Stars](https://img.shields.io/github/stars/basecamp/kamal?style=social&color=white)](https://github.com/basecamp/kamal/stargazers)  
   Zero-downtime container deployment tool from 37signals that turns any bare-metal server or cloud VM into a production web host using Docker and Kamal Proxy.
 
-- **[workerd (Cloudflare Workers Runtime)](https://github.com/cloudflare/workerd)** [![GitHub stars](https://img.shields.io/github/stars/cloudflare/workerd?style=social&color=white)](https://github.com/cloudflare/workerd/stargazers)  
+- **[workerd (Cloudflare Workers Runtime)](https://github.com/cloudflare/workerd)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudflare/workerd?style=social&color=white)](https://github.com/cloudflare/workerd/stargazers)  
   Open-source JavaScript and WebAssembly serverless runtime powering Cloudflare Workers, enabling developers to run and self-host isolate-based edge compute anywhere.
 
-- **[Spin (Fermyon / CNCF)](https://github.com/fermyon/spin)** [![GitHub stars](https://img.shields.io/github/stars/fermyon/spin?style=social&color=white)](https://github.com/fermyon/spin/stargazers)  
+- **[Spin (Fermyon / CNCF)](https://github.com/fermyon/spin)** [![GitHub_Stars](https://img.shields.io/github/stars/fermyon/spin?style=social&color=white)](https://github.com/fermyon/spin/stargazers)  
   Open-source framework for building and running ultra-fast, sub-millisecond cold-start WebAssembly microservices and web apps across edge and cloud nodes.
 
-- **[Piku](https://github.com/piku/piku)** [![GitHub stars](https://img.shields.io/github/stars/piku/piku?style=social&color=white)](https://github.com/piku/piku/stargazers)  
+- **[Piku](https://github.com/piku/piku)** [![GitHub_Stars](https://img.shields.io/github/stars/piku/piku?style=social&color=white)](https://github.com/piku/piku/stargazers)  
   Tiny, zero-dependency Python script enabling `git push` deployments to your own Raspberry Pi, VPS, or edge server—ideal for lightweight self-hosted apps.
 
-- **[wasmCloud](https://github.com/wasmCloud/wasmCloud)** [![GitHub stars](https://img.shields.io/github/stars/wasmCloud/wasmCloud?style=social&color=white)](https://github.com/wasmCloud/wasmCloud/stargazers)  
+- **[wasmCloud](https://github.com/wasmCloud/wasmCloud)** [![GitHub_Stars](https://img.shields.io/github/stars/wasmCloud/wasmCloud?style=social&color=white)](https://github.com/wasmCloud/wasmCloud/stargazers)  
   CNCF open-source distributed application runtime built on WebAssembly and NATS enabling portable actor workloads to run seamlessly across edge devices and multi-cloud regions.
 
 ---
