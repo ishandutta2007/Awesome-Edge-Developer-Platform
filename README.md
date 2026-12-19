@@ -1,46 +1,36 @@
-# Awesome-Edge-Developer-Platform
+![Awesome Edge Developer Platform](assets/banner.svg)
 
-## Top Edge Developer Platform Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Edge-Developer-Platform/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome Edge Developer Platform
 
+> **Curated Directory of Edge Serverless Runtimes, Self-Hosted PaaS, Git-Push Preview Deployments, Edge Storage & KV, Isolate Computing & Full-Stack Edge Frameworks**  
+> *Last updated: December 2026*
 
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
+This repository is a comprehensive, SEO-friendly guide to **SaaS/commercial Edge Developer Platforms** and **open-source self-hosted PaaS & edge runtime projects**. These ecosystems empower full-stack developers, platform engineers, and DevOps teams to deploy web applications, edge middleware, V8/WebAssembly isolates, distributed KV/SQL databases, and container workloads globally with zero cold starts, instant Git-branch preview environments, automatic TLS, and integrated CLI workflows.
 
-*Focused on Edge Serverless Runtimes, Self-Hosted PaaS, Git-Push Preview Deployments, Edge Storage & KV, Isolate Computing & Full-Stack Edge Frameworks*  
+## 📑 Table of Contents
+- [🌐 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-**Last updated: December 2026**
+---
 
+## 🌐 Sector Overview & Market Dynamics
 
+The global **Edge Computing & Edge Developer Platform** market is estimated at **$25B–$35B+ in 2026** (projected to exceed $100B+ by 2030, growing at >25% CAGR), driven by AI-native app generation, low-latency inference, and global serverless workloads. The sector is **moderately concentrated at the top**—with hyperscalers and major edge clouds (AWS, Cloudflare, Vercel, Supabase) capturing significant enterprise share—while remaining **vibrantly fragmented in the mid-market and self-hosted PaaS tier** (Render, Railway, Fly.io, Coolify, Dokploy) rather than a strict winner-take-all market.
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Edge Developer Platforms**. These ecosystems empower developers to deploy full-stack web applications, edge middleware, V8/WebAssembly isolates, distributed KV/SQL databases, and container workloads globally with zero cold starts, instant Git-branch preview environments, automatic TLS, and integrated CLI workflows.
+---
 
-
-
-**Examples** include Cloudflare Developer Platform, Vercel, Netlify, AWS Amplify, Supabase, Fly.io, Render, Railway, Heroku, and Deno Deploy (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, full-featured open-source Vercel/Heroku/Railway alternatives (Coolify, Dokploy, CapRover, Dokku), V8 and WebAssembly edge runtimes (workerd, Deno, Spin, wasmCloud), open Backend-as-a-Service stacks (Supabase, Appwrite, PocketBase), and full-stack edge frameworks — ideal for full-stack developers, platform engineers, DevOps teams, and indie hackers.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Platform | Description | Starting Paid Pricing | Free Tier Limit | Company Size (Valuation / Market Cap) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,142 +45,77 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Fly.io](https://fly.io)** | Developer-focused distributed application platform running Firecracker microVMs close to users across 30+ global regions with private WireGuard mesh networking and Anycast routing. | Pay-as-you-go: ~$1.94/mo per shared-cpu-1x (256 MB RAM); Managed Postgres from $4/mo | $5/mo usage credit (requires credit card; covers up to 3 shared-cpu-1x 256 MB VMs) or 7-day $1 trial without card | ~$300M+ Est. Valuation (~$11M ARR) |
 | **[Deno Deploy](https://deno.com)** | Globally distributed serverless JavaScript and TypeScript isolate runtime built on Deno offering sub-millisecond cold starts, Deno KV, and native Web Standard APIs. | Pro: $20/mo (includes 5M requests & 100 GiB egress/mo) | 1M HTTP requests/mo, 20 GiB egress/mo, 10 hrs active CPU/mo, 150 GiB-hrs memory, 5 custom domains | ~$100M+ Est. Valuation ($26M+ Funding) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Sorted by GitHub stars (descending). Click any star badge to view its stargazers.
 
-
-
-- **[Coolify](https://github.com)**  
-
-  Flagship open-source, self-hostable Heroku, Netlify, and Vercel alternative enabling automatic Git deployments, PR previews, SSL certificates, databases, and Docker services on any VPS.
-
-
-
-- **[Dokploy](https://github.com)**  
-
-  Modern open-source Platform-as-a-Service (PaaS) built on Docker and Traefik offering one-click app templates, multi-server cluster scaling, database backups, and Git-push CI/CD.
-
-
-
-- **[CapRover](https://github.com)**  
-
-  Easy-to-use open-source PaaS and automated web server manager turning bare-metal or cloud VMs into a scalable Heroku-like deployment platform with Let's Encrypt SSL.
-
-
-
-- **[Dokku](https://github.com)**  
-
-  Lightweight, Docker-powered mini-Heroku PaaS supporting familiar `git push` workflows, Cloud Native Buildpacks, zero-downtime deploys, and official database/cache plugins.
-
-
-
-- **[workerd (Cloudflare Workers Runtime)](https://github.com)**  
-
-  Open-source JavaScript and WebAssembly serverless runtime powering Cloudflare Workers, enabling developers to run and self-host isolate-based edge compute anywhere.
-
-
-
-- **[Deno (`denoland/deno`)](https://github.com)**  
-
-  Modern, secure open-source JavaScript and TypeScript runtime featuring built-in tooling, Web Standard APIs, sandboxing, and self-hostable edge serverless execution.
-
-
-
-- **[Spin (Fermyon / CNCF)](https://github.com)**  
-
-  Open-source framework for building and running ultra-fast, sub-millisecond cold-start WebAssembly microservices and web apps across edge and cloud nodes.
-
-
-
-- **[wasmCloud](https://github.com)**  
-
-  CNCF open-source distributed application runtime built on WebAssembly and NATS enabling portable actor workloads to run seamlessly across edge devices and multi-cloud regions.
-
-
-
-- **[Supabase (Self-Hosted Stack)](https://github.com)**  
-
+- **[Supabase (Self-Hosted Stack)](https://github.com/supabase/supabase)** [![GitHub stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
   Complete open-source Backend-as-a-Service combining PostgreSQL, PostgREST, GoTrue auth, Realtime engine, Storage API, and Edge Runtime deployable via Docker or Kubernetes.
 
+- **[Deno (`denoland/deno`)](https://github.com/denoland/deno)** [![GitHub stars](https://img.shields.io/github/stars/denoland/deno?style=social&color=white)](https://github.com/denoland/deno/stargazers)  
+  Modern, secure open-source JavaScript and TypeScript runtime featuring built-in tooling, Web Standard APIs, sandboxing, and self-hostable edge serverless execution.
 
+- **[Coolify](https://github.com/coollabsio/coolify)** [![GitHub stars](https://img.shields.io/github/stars/coollabsio/coolify?style=social&color=white)](https://github.com/coollabsio/coolify/stargazers)  
+  Flagship open-source, self-hostable Heroku, Netlify, and Vercel alternative enabling automatic Git deployments, PR previews, SSL certificates, databases, and Docker services on any VPS.
 
-- **[Appwrite](https://github.com)**  
-
-  End-to-end open-source Backend-as-a-Service platform offering databases, OAuth/SSO authentication, file storage, serverless functions, and real-time events.
-
-
-
-- **[PocketBase](https://github.com)**  
-
+- **[PocketBase](https://github.com/pocketbase/pocketbase)** [![GitHub stars](https://img.shields.io/github/stars/pocketbase/pocketbase?style=social&color=white)](https://github.com/pocketbase/pocketbase/stargazers)  
   Ultra-lightweight, single-binary open-source backend written in Go bundling an embedded SQLite database, real-time subscriptions, user auth, file storage, and an admin UI.
 
+- **[Appwrite](https://github.com/appwrite/appwrite)** [![GitHub stars](https://img.shields.io/github/stars/appwrite/appwrite?style=social&color=white)](https://github.com/appwrite/appwrite/stargazers)  
+  End-to-end open-source Backend-as-a-Service platform offering databases, OAuth/SSO authentication, file storage, serverless functions, and real-time events.
 
+- **[Dokploy](https://github.com/Dokploy/dokploy)** [![GitHub stars](https://img.shields.io/github/stars/Dokploy/dokploy?style=social&color=white)](https://github.com/Dokploy/dokploy/stargazers)  
+  Modern open-source Platform-as-a-Service (PaaS) built on Docker and Traefik offering one-click app templates, multi-server cluster scaling, database backups, and Git-push CI/CD.
 
-- **[SST (Serverless Stack)](https://github.com)**  
+- **[Dokku](https://github.com/dokku/dokku)** [![GitHub stars](https://img.shields.io/github/stars/dokku/dokku?style=social&color=white)](https://github.com/dokku/dokku/stargazers)  
+  Lightweight, Docker-powered mini-Heroku PaaS supporting familiar `git push` workflows, Cloud Native Buildpacks, zero-downtime deploys, and official database/cache plugins.
 
+- **[SST (Serverless Stack)](https://github.com/sst/sst)** [![GitHub stars](https://img.shields.io/github/stars/sst/sst?style=social&color=white)](https://github.com/sst/sst/stargazers)  
   Open-source framework for building full-stack serverless and edge applications on AWS and Cloudflare with live local debugging and infrastructure-as-code in TypeScript.
 
-
-
-- **[OpenNext](https://github.com)**  
-
-  Open-source adapter transforming Next.js builds into self-hostable serverless and edge packages deployable across AWS Lambda, Cloudflare Workers, and Node/Docker environments.
-
-
-
-- **[Hono](https://github.com)**  
-
-  Ultrafast, lightweight, Web Standards-based open-source web framework built specifically for edge runtimes (Cloudflare Workers, Deno, Bun, Fastly Compute, and Node.js).
-
-
-
-- **[Nitro (UnJS)](https://github.com)**  
-
-  Universal open-source server engine powering Nuxt and TanStack Start that compiles full-stack APIs and SSR apps to run on any edge worker, serverless function, or Node server.
-
-
-
-- **[OpenFaaS](https://github.com)**  
-
+- **[OpenFaaS](https://github.com/openfaas/faas)** [![GitHub stars](https://img.shields.io/github/stars/openfaas/faas?style=social&color=white)](https://github.com/openfaas/faas/stargazers)  
   Open-source serverless functions platform making it simple to deploy event-driven functions and microservices onto Kubernetes and edge clusters with auto-scaling.
 
+- **[CapRover](https://github.com/caprover/caprover)** [![GitHub stars](https://img.shields.io/github/stars/caprover/caprover?style=social&color=white)](https://github.com/caprover/caprover/stargazers)  
+  Easy-to-use open-source PaaS and automated web server manager turning bare-metal or cloud VMs into a scalable Heroku-like deployment platform with Let's Encrypt SSL.
 
+- **[Kamal](https://github.com/basecamp/kamal)** [![GitHub stars](https://img.shields.io/github/stars/basecamp/kamal?style=social&color=white)](https://github.com/basecamp/kamal/stargazers)  
+  Zero-downtime container deployment tool from 37signals that turns any bare-metal server or cloud VM into a production web host using Docker and Kamal Proxy.
 
-- **[Knative](https://github.com)**  
+- **[workerd (Cloudflare Workers Runtime)](https://github.com/cloudflare/workerd)** [![GitHub stars](https://img.shields.io/github/stars/cloudflare/workerd?style=social&color=white)](https://github.com/cloudflare/workerd/stargazers)  
+  Open-source JavaScript and WebAssembly serverless runtime powering Cloudflare Workers, enabling developers to run and self-host isolate-based edge compute anywhere.
 
-  CNCF open-source Kubernetes-based platform providing serverless scale-to-zero request routing, revision tracking, and event-driven execution on your own infrastructure.
+- **[Spin (Fermyon / CNCF)](https://github.com/fermyon/spin)** [![GitHub stars](https://img.shields.io/github/stars/fermyon/spin?style=social&color=white)](https://github.com/fermyon/spin/stargazers)  
+  Open-source framework for building and running ultra-fast, sub-millisecond cold-start WebAssembly microservices and web apps across edge and cloud nodes.
 
+- **[Piku](https://github.com/piku/piku)** [![GitHub stars](https://img.shields.io/github/stars/piku/piku?style=social&color=white)](https://github.com/piku/piku/stargazers)  
+  Tiny, zero-dependency Python script enabling `git push` deployments to your own Raspberry Pi, VPS, or edge server—ideal for lightweight self-hosted apps.
 
+- **[wasmCloud](https://github.com/wasmCloud/wasmCloud)** [![GitHub stars](https://img.shields.io/github/stars/wasmCloud/wasmCloud?style=social&color=white)](https://github.com/wasmCloud/wasmCloud/stargazers)  
+  CNCF open-source distributed application runtime built on WebAssembly and NATS enabling portable actor workloads to run seamlessly across edge devices and multi-cloud regions.
 
-- **[MinIO](https://github.com)**  
+---
 
-  High-performance, Kubernetes-native open-source S3-compatible object storage serving as a self-hosted alternative to Cloudflare R2 and AWS S3.
+## 🤝 How to Contribute
 
+Contributions are welcome! Open a Pull Request to add or update Edge Developer Platforms, self-hosted PaaS tools, or WebAssembly runtimes. Please keep descriptions factual, include official links, and follow the existing table/list format.
 
+---
 
-- **[Turso / libSQL (`tursodatabase/libsql`)](https://github.com)**  
+## ⭐ Star History
 
-  Open-source, open-contribution fork of SQLite engineered for low-latency edge compute, embedded replicas, and HTTP-based serverless database querying.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Edge-Developer-Platform&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Edge-Developer-Platform&type=date&legend=top-left)
 
+---
 
+## 💖 Support
 
-- **[Miniflare (Cloudflare Workers Local Simulator)](https://github.com)**  
+Thank you for exploring **Awesome Edge Developer Platform**! 🙌  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new edge tools
+- 📢 **Sharing** it with your team and developer community
 
-  Open-source, high-fidelity local simulator for Cloudflare Workers, D1, R2, KV, and Durable Objects enabling instant offline edge development and testing.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[Ptah.sh](https://github.com)** — Self-hosted, open-source Docker Swarm PaaS featuring one-click app templates, automated SSL, S3 backups, and Git deployments.
-
-- **[Kubero](https://github.com)** — Open-source Heroku-like PaaS built on top of Kubernetes offering GitOps pipelines, review apps, and add-on operators.
-
-- **[Bun (`oven-sh/bun`)](https://github.com)** — All-in-one fast JavaScript/TypeScript runtime, bundler, test runner, and package manager widely used in modern edge and serverless containers.
-
-- **[Firecracker (AWS)](https://github.com)** — Open-source virtualization engine written in Rust for launching lightweight, secure multi-tenant microVMs in milliseconds (powering Fly.io).
-
-- **[Traefik Proxy](https://github.com)** — Cloud-native open-source edge router and reverse proxy providing automatic service discovery, Let's Encrypt TLS, and middleware for self-hosted PaaS setups.
+[![Buy Me A Coffee / Sponsor](https://img.shields.io/badge/Sponsor-ishandutta2007-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
