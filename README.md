@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cloudflare Developer Platform (Workers, Pages, D1, R2, KV)](https://cloudflare.com)**  
-
-  Global Anycast developer platform running JavaScript, Python, and WebAssembly isolates across 300+ cities alongside serverless SQL (D1), zero-egress object storage (R2), Durable Objects, and Queues.
-
-
-
-- **[Vercel](https://vercel.com)**  
-
-  Frontend cloud and edge developer platform featuring automatic Git preview deployments, Edge Functions, Edge Middleware, Fluid Compute, and deep Next.js/AI SDK integration.
-
-
-
-- **[Netlify](https://netlify.com)**  
-
-  Composable web development platform uniting Git-driven CI/CD, Deno-powered Edge Functions, Netlify Blobs, Image CDN, and instant atomic rollbacks.
-
-
-
-- **[AWS Amplify](https://amazon.com)**  
-
-  Full-stack cloud application platform enabling frontend and mobile developers to build, host, and scale SSR web apps, authentication, data backends, and storage on AWS.
-
-
-
-- **[Supabase](https://supabase.com)**  
-
-  Cloud Postgres developer platform providing instant REST/GraphQL APIs, authentication, real-time subscriptions, S3-compatible storage, pgvector, and globally distributed Deno Edge Functions.
-
-
-
-- **[Fly.io](https://fly.io)**  
-
-  Developer-focused distributed application platform running Firecracker microVMs close to users across 30+ global regions with private WireGuard mesh networking and Anycast routing.
-
-
-
-- **[Render](https://render.com)**  
-
-  Unified cloud platform for hosting web services, static sites, cron jobs, private microservices, managed PostgreSQL, and Redis with zero-downtime Git deploys.
-
-
-
-- **[Railway](https://railway.app)**  
-
-  Instant infrastructure and deployment platform offering canvas-based service orchestration, PR preview environments, usage-based scaling, and one-click databases.
-
-
-
-- **[Heroku](https://heroku.com)**  
-
-  Pioneering Platform-as-a-Service (PaaS) renowned for its `git push heroku main` developer experience, buildpacks, managed Postgres/Redis add-ons, and dyno scaling.
-
-
-
-- **[Deno Deploy](https://deno.com)**  
-
-  Globally distributed serverless JavaScript and TypeScript isolate runtime built on Deno offering sub-millisecond cold starts, Deno KV, and native Web Standard APIs.
+| Platform | Description | Starting Paid Pricing | Free Tier Limit | Company Size (Valuation / Market Cap) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[AWS Amplify](https://amazon.com)** | Full-stack cloud application platform enabling frontend and mobile developers to build, host, and scale SSR web apps, authentication, data backends, and storage on AWS. | Pay-as-you-go: $0.01/build min, $0.15/GB served, $0.023/GB stored | 1,000 build mins/mo, 15 GB data transfer/mo, 5 GB storage (12-mo Free Tier); AWS Lambda 1M free reqs/mo (Always Free) | ~$2.3T+ Market Cap (Amazon / AWS ~$100B+ ARR) |
+| **[Heroku](https://heroku.com)** | Pioneering Platform-as-a-Service (PaaS) renowned for its `git push heroku main` developer experience, buildpacks, managed Postgres/Redis add-ons, and dyno scaling. | Eco Dyno: $5/mo (1,000 shared compute hrs); Basic Dyno: $7/mo (always-on, 0.5 GB RAM); Postgres from $5/mo | No always-free tier; Eco Dynos ($5/mo) sleep after 30 mins inactivity; occasional student/GitHub Education credits | ~$250B+ Market Cap (Salesforce subsidiary) |
+| **[Cloudflare Developer Platform](https://cloudflare.com)** | Global Anycast developer platform running JavaScript, Python, and WebAssembly isolates across 300+ cities alongside serverless SQL (D1), zero-egress object storage (R2), Durable Objects, and Queues. | Workers Paid: $5/mo (includes 10M requests & 30M CPU ms/mo) | 100,000 Workers requests/day, 10 ms CPU/invocation, 128 MB RAM; unlimited static Pages requests | ~$110B Market Cap (~$2.7B+ TTM Revenue) |
+| **[Supabase](https://supabase.com)** | Cloud Postgres developer platform providing instant REST/GraphQL APIs, authentication, real-time subscriptions, S3-compatible storage, pgvector, and globally distributed Deno Edge Functions. | Pro: $25/mo per project (includes $10 compute credit, 8 GB DB, 100K MAUs) | 2 active projects, 500 MB DB, 50,000 MAUs, 1 GB storage, 5 GB egress, 500K Edge Function invocations/mo (pauses after 7 days idle) | ~$10.5B Valuation (Series F) |
+| **[Vercel](https://vercel.com)** | Frontend cloud and edge developer platform featuring automatic Git preview deployments, Edge Functions, Edge Middleware, Fluid Compute, and deep Next.js/AI SDK integration. | Pro: $20/user/mo (includes 1 TB Fast Data Transfer & commercial use) | Hobby (non-commercial only): 100 GB Fast Data Transfer/mo, 1M Edge Requests/mo | ~$9.3B Valuation (Series F) |
+| **[Netlify](https://netlify.com)** | Composable web development platform uniting Git-driven CI/CD, Deno-powered Edge Functions, Netlify Blobs, Image CDN, and instant atomic rollbacks. | Pro: $19/member/mo (higher credit pool & team features) | 300 credits/mo hard limit (~15 GB bandwidth or ~20 production deploys/mo; commercial use allowed) | ~$2.0B Valuation (Series D) |
+| **[Render](https://render.com)** | Unified cloud platform for hosting web services, static sites, cron jobs, private microservices, managed PostgreSQL, and Redis with zero-downtime Git deploys. | Pro Workspace: $25/mo + compute (Web Services from $7/mo, Postgres from $6/mo) | 25 services, 5 GB bandwidth/mo, 500 build mins/mo (sleeps after 15 mins idle); 1 GB Postgres (expires after 30 days) | ~$1.5B Valuation |
+| **[Railway](https://railway.app)** | Instant infrastructure and deployment platform offering canvas-based service orchestration, PR preview environments, usage-based scaling, and one-click databases. | Hobby: $5/mo minimum usage credit | $1–$5 usage credit, 1 project, up to 3 services, 0.5 GB RAM & 0.5 GB volume per service (sleeps when idle) | ~$500M+ Est. Valuation ($100M Series B, ~$100M ARR) |
+| **[Fly.io](https://fly.io)** | Developer-focused distributed application platform running Firecracker microVMs close to users across 30+ global regions with private WireGuard mesh networking and Anycast routing. | Pay-as-you-go: ~$1.94/mo per shared-cpu-1x (256 MB RAM); Managed Postgres from $4/mo | $5/mo usage credit (requires credit card; covers up to 3 shared-cpu-1x 256 MB VMs) or 7-day $1 trial without card | ~$300M+ Est. Valuation (~$11M ARR) |
+| **[Deno Deploy](https://deno.com)** | Globally distributed serverless JavaScript and TypeScript isolate runtime built on Deno offering sub-millisecond cold starts, Deno KV, and native Web Standard APIs. | Pro: $20/mo (includes 5M requests & 100 GiB egress/mo) | 1M HTTP requests/mo, 20 GiB egress/mo, 10 hrs active CPU/mo, 150 GiB-hrs memory, 5 custom domains | ~$100M+ Est. Valuation ($26M+ Funding) |
 
 
 
